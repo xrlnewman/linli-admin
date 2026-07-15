@@ -465,7 +465,8 @@ onMounted(() => {
         :xs="12"
         :sm="8"
         :md="6"
-        :lg="3"
+        :lg="6"
+        :xl="3"
         class="stat-col"
       >
         <StatCard
